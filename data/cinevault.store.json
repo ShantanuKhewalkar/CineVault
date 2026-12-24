@@ -1,0 +1,579 @@
+{
+  "users": [
+    {
+      "id": "usr_e38fc7a70e3c1fd3",
+      "email": "demo@cinevault.app",
+      "username": "Aarav Mehta",
+      "passwordHash": "5d754fdd5d3fde93b843f88c6ac0f4da:8db1764cfe848e1aa0e7f65708b4e8e7059c89813bb9776295154d13696735e463ede0ec173e37680a4d9101893546642695cc15ea9d9229c8b8bd949dca11be",
+      "isDemo": true,
+      "createdAt": "2026-12-24T00:54:17.003Z"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "prf_c55ac7d6634c374c",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "name": "Aarav",
+      "avatarColor": "#7C5CFC",
+      "isDefault": true,
+      "preferences": {
+        "theme": "dark",
+        "region": "IN",
+        "preferredGenres": [
+          "Science Fiction",
+          "Drama",
+          "Thriller"
+        ],
+        "preferredOttIds": [
+          8,
+          119,
+          2336
+        ],
+        "spoilerProtection": true,
+        "availabilityAlerts": true
+      },
+      "createdAt": "2026-12-24T00:54:17.003Z"
+    },
+    {
+      "id": "prf_1e64b7e0d7df44ef",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "name": "Maya",
+      "avatarColor": "#E5A93D",
+      "isDefault": false,
+      "preferences": {
+        "theme": "dark",
+        "region": "IN",
+        "preferredGenres": [
+          "Drama",
+          "Science Fiction",
+          "Thriller"
+        ],
+        "preferredOttIds": [
+          8,
+          119,
+          2336
+        ],
+        "spoilerProtection": true,
+        "availabilityAlerts": true
+      },
+      "createdAt": "2026-12-24T00:54:17.004Z"
+    }
+  ],
+  "library": [
+    {
+      "tmdbId": 95396,
+      "mediaType": "tv",
+      "title": "Severance",
+      "year": 2022,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "posterUrl": null,
+      "backdropUrl": "/src/assets/images/cinevault_hero_backdrop_1798073150745.jpg",
+      "posterPalette": {
+        "from": "#101F29",
+        "via": "#193545",
+        "to": "#0B0E14",
+        "accent": "#75C9E0",
+        "motif": "monolith"
+      },
+      "voteAverage": 8.4,
+      "runtimeMinutes": 50,
+      "originalLanguage": "en",
+      "languageLabel": "English",
+      "director": "Dan Erickson",
+      "status": "currently_watching",
+      "inWishlist": false,
+      "personalRating": 9,
+      "review": "Razor-sharp production design and a hypnotic slow-burn mystery.",
+      "reviewHasSpoilers": false,
+      "notes": "Watching one episode on Friday evenings.",
+      "startedAt": "2026-11-18T18:00:00.000Z",
+      "completedAt": null,
+      "currentSeason": 2,
+      "currentEpisode": 3,
+      "totalSeasons": 2,
+      "totalEpisodes": 19,
+      "watchedEpisodes": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4",
+        "1-5",
+        "1-6",
+        "1-7",
+        "1-8",
+        "1-9",
+        "2-1",
+        "2-2"
+      ],
+      "id": "lib_28365b7f3a8a1c82",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.005Z",
+      "updatedAt": "2026-12-24T00:54:17.005Z"
+    },
+    {
+      "tmdbId": 76331,
+      "mediaType": "tv",
+      "title": "Succession",
+      "year": 2018,
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "posterUrl": "/src/assets/images/poster_glass_dynasty_1798073152145.jpg",
+      "backdropUrl": "/src/assets/images/cinevault_hero_backdrop_1798073150745.jpg",
+      "posterPalette": {
+        "from": "#171C24",
+        "via": "#232B38",
+        "to": "#0B0A0F",
+        "accent": "#D6A85E",
+        "motif": "monolith"
+      },
+      "voteAverage": 8.6,
+      "runtimeMinutes": 58,
+      "originalLanguage": "en",
+      "languageLabel": "English",
+      "director": "Jesse Armstrong",
+      "status": "currently_watching",
+      "inWishlist": false,
+      "personalRating": 9,
+      "review": "Dialogue feels like chamber music mixed with corporate sabotage.",
+      "reviewHasSpoilers": false,
+      "notes": "Rewatching before finishing Season 3.",
+      "startedAt": "2026-10-05T19:00:00.000Z",
+      "completedAt": null,
+      "currentSeason": 1,
+      "currentEpisode": 7,
+      "totalSeasons": 4,
+      "totalEpisodes": 29,
+      "watchedEpisodes": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4",
+        "1-5",
+        "1-6"
+      ],
+      "id": "lib_d0c817980b542e4d",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.005Z",
+      "updatedAt": "2026-12-24T00:54:17.005Z"
+    },
+    {
+      "tmdbId": 693134,
+      "mediaType": "movie",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "genres": [
+        "Science Fiction",
+        "Adventure",
+        "Drama"
+      ],
+      "posterUrl": "/src/assets/images/poster_echoes_of_saturn_1798073152526.jpg",
+      "backdropUrl": "/src/assets/images/cinevault_hero_backdrop_1798073150745.jpg",
+      "posterPalette": {
+        "from": "#1A1624",
+        "via": "#2C2318",
+        "to": "#0B0A0F",
+        "accent": "#E5A93D",
+        "motif": "orbit"
+      },
+      "voteAverage": 8.2,
+      "runtimeMinutes": 166,
+      "originalLanguage": "en",
+      "languageLabel": "English",
+      "director": "Denis Villeneuve",
+      "status": "watched",
+      "inWishlist": false,
+      "personalRating": 9,
+      "review": "Monumental sound design and haunting restraint in the final act.",
+      "reviewHasSpoilers": true,
+      "notes": "Watched in IMAX.",
+      "startedAt": "2026-08-12T15:00:00.000Z",
+      "completedAt": "2026-08-12T17:46:00.000Z",
+      "currentSeason": 1,
+      "currentEpisode": 1,
+      "totalSeasons": 1,
+      "totalEpisodes": 1,
+      "watchedEpisodes": [],
+      "id": "lib_a4919777a05ab0ba",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.006Z",
+      "updatedAt": "2026-12-24T00:54:17.006Z"
+    },
+    {
+      "tmdbId": 872585,
+      "mediaType": "movie",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "genres": [
+        "Drama",
+        "History",
+        "Biography"
+      ],
+      "posterUrl": "/src/assets/images/poster_last_frame_1798073152834.jpg",
+      "backdropUrl": "/src/assets/images/cinevault_hero_backdrop_1798073150745.jpg",
+      "posterPalette": {
+        "from": "#281A10",
+        "via": "#18131A",
+        "to": "#0B0A0F",
+        "accent": "#E5A93D",
+        "motif": "cinema"
+      },
+      "voteAverage": 8.1,
+      "runtimeMinutes": 180,
+      "originalLanguage": "en",
+      "languageLabel": "English",
+      "director": "Christopher Nolan",
+      "status": "watched",
+      "inWishlist": false,
+      "personalRating": 9,
+      "review": "A gripping three-hour thriller built around memory and responsibility.",
+      "reviewHasSpoilers": false,
+      "notes": "",
+      "startedAt": "2026-07-04T19:00:00.000Z",
+      "completedAt": "2026-07-04T22:00:00.000Z",
+      "currentSeason": 1,
+      "currentEpisode": 1,
+      "totalSeasons": 1,
+      "totalEpisodes": 1,
+      "watchedEpisodes": [],
+      "id": "lib_ef5e42a0f741385a",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.007Z",
+      "updatedAt": "2026-12-24T00:54:17.007Z"
+    },
+    {
+      "tmdbId": 1209290,
+      "mediaType": "movie",
+      "title": "All We Imagine as Light",
+      "year": 2024,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "posterUrl": "/src/assets/images/poster_monsoon_letters_1798073153295.jpg",
+      "backdropUrl": "/src/assets/images/cinevault_hero_backdrop_1798073150745.jpg",
+      "posterPalette": {
+        "from": "#12262E",
+        "via": "#1D332D",
+        "to": "#0C1216",
+        "accent": "#6CC4A1",
+        "motif": "horizon"
+      },
+      "voteAverage": 7.9,
+      "runtimeMinutes": 118,
+      "originalLanguage": "ml",
+      "languageLabel": "Malayalam",
+      "director": "Payal Kapadia",
+      "status": "want_to_watch",
+      "inWishlist": true,
+      "personalRating": null,
+      "review": "",
+      "reviewHasSpoilers": false,
+      "notes": "Save for a quiet rainy weekend.",
+      "startedAt": null,
+      "completedAt": null,
+      "currentSeason": 1,
+      "currentEpisode": 1,
+      "totalSeasons": 1,
+      "totalEpisodes": 1,
+      "watchedEpisodes": [],
+      "id": "lib_61570c80d46e9c4e",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.007Z",
+      "updatedAt": "2026-12-24T00:54:17.007Z"
+    },
+    {
+      "tmdbId": 496243,
+      "mediaType": "movie",
+      "title": "Parasite",
+      "year": 2019,
+      "genres": [
+        "Comedy",
+        "Thriller",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "backdropUrl": null,
+      "posterPalette": {
+        "from": "#1A1C16",
+        "via": "#2C2F26",
+        "to": "#0C0D0A",
+        "accent": "#9BB582",
+        "motif": "monolith"
+      },
+      "voteAverage": 8.5,
+      "runtimeMinutes": 132,
+      "originalLanguage": "ko",
+      "languageLabel": "Korean",
+      "director": "Bong Joon-ho",
+      "status": "watched",
+      "inWishlist": false,
+      "personalRating": 10,
+      "review": "Every frame serves the story. Flawless shift in tone at the midpoint.",
+      "reviewHasSpoilers": false,
+      "notes": "All-time favorite.",
+      "startedAt": "2026-06-14T20:00:00.000Z",
+      "completedAt": "2026-06-14T22:15:00.000Z",
+      "currentSeason": 1,
+      "currentEpisode": 1,
+      "totalSeasons": 1,
+      "totalEpisodes": 1,
+      "watchedEpisodes": [],
+      "id": "lib_b0bb7d32605dd55f",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.007Z",
+      "updatedAt": "2026-12-24T00:54:17.007Z"
+    },
+    {
+      "tmdbId": 1022256,
+      "mediaType": "movie",
+      "title": "Maharaja",
+      "year": 2024,
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama"
+      ],
+      "posterUrl": null,
+      "backdropUrl": null,
+      "posterPalette": {
+        "from": "#241819",
+        "via": "#3A2322",
+        "to": "#0D090A",
+        "accent": "#D97757",
+        "motif": "noir"
+      },
+      "voteAverage": 8.1,
+      "runtimeMinutes": 141,
+      "originalLanguage": "ta",
+      "languageLabel": "Tamil",
+      "director": "Nithilan Saminathan",
+      "status": "want_to_watch",
+      "inWishlist": true,
+      "personalRating": null,
+      "review": "",
+      "reviewHasSpoilers": false,
+      "notes": "Recommended by friends for the screenplay twist.",
+      "startedAt": null,
+      "completedAt": null,
+      "currentSeason": 1,
+      "currentEpisode": 1,
+      "totalSeasons": 1,
+      "totalEpisodes": 1,
+      "watchedEpisodes": [],
+      "id": "lib_1c2bfcdc4bfa886b",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.008Z",
+      "updatedAt": "2026-12-24T00:54:17.008Z"
+    },
+    {
+      "tmdbId": 70523,
+      "mediaType": "tv",
+      "title": "Dark",
+      "year": 2017,
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Science Fiction"
+      ],
+      "posterUrl": null,
+      "backdropUrl": null,
+      "posterPalette": {
+        "from": "#16171C",
+        "via": "#272630",
+        "to": "#0A0A0D",
+        "accent": "#EAB308",
+        "motif": "orbit"
+      },
+      "voteAverage": 8.7,
+      "runtimeMinutes": 54,
+      "originalLanguage": "en",
+      "languageLabel": "English",
+      "director": "Baran bo Odar",
+      "status": "completed",
+      "inWishlist": false,
+      "personalRating": 10,
+      "review": "The tightest three-season puzzle box ever put on television.",
+      "reviewHasSpoilers": false,
+      "notes": "Completed entire run.",
+      "startedAt": "2026-03-01T18:00:00.000Z",
+      "completedAt": "2026-05-19T21:00:00.000Z",
+      "currentSeason": 3,
+      "currentEpisode": 8,
+      "totalSeasons": 3,
+      "totalEpisodes": 26,
+      "watchedEpisodes": [
+        "1-1",
+        "1-2",
+        "1-3",
+        "1-4",
+        "1-5",
+        "1-6",
+        "1-7",
+        "1-8",
+        "1-9",
+        "1-10",
+        "2-1",
+        "2-2",
+        "2-3",
+        "2-4",
+        "2-5",
+        "2-6",
+        "2-7",
+        "2-8",
+        "3-1",
+        "3-2",
+        "3-3",
+        "3-4",
+        "3-5",
+        "3-6",
+        "3-7",
+        "3-8"
+      ],
+      "id": "lib_9e59f08d8c46abc2",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "createdAt": "2026-12-24T00:54:17.008Z",
+      "updatedAt": "2026-12-24T00:54:17.008Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "col_024e33cba79ce27d",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "name": "Weekend Watchlist",
+      "description": "Focused dramas and sharp thrillers queued for quiet evenings.",
+      "items": [
+        {
+          "tmdbId": 1209290,
+          "mediaType": "movie",
+          "title": "All We Imagine as Light",
+          "year": 2024,
+          "posterUrl": "/src/assets/images/poster_monsoon_letters_1798073153295.jpg",
+          "posterPalette": {
+            "from": "#12262E",
+            "via": "#1D332D",
+            "to": "#0C1216",
+            "accent": "#6CC4A1",
+            "motif": "horizon"
+          },
+          "voteAverage": 7.9
+        },
+        {
+          "tmdbId": 1022256,
+          "mediaType": "movie",
+          "title": "Maharaja",
+          "year": 2024,
+          "posterUrl": null,
+          "posterPalette": {
+            "from": "#241819",
+            "via": "#3A2322",
+            "to": "#0D090A",
+            "accent": "#D97757",
+            "motif": "noir"
+          },
+          "voteAverage": 8.1
+        },
+        {
+          "tmdbId": 1168917,
+          "mediaType": "movie",
+          "title": "Manjummel Boys",
+          "year": 2024,
+          "posterUrl": null,
+          "posterPalette": {
+            "from": "#13211E",
+            "via": "#1E332D",
+            "to": "#0A100F",
+            "accent": "#76B9A8",
+            "motif": "prism"
+          },
+          "voteAverage": 8.2
+        }
+      ],
+      "createdAt": "2026-12-24T00:54:17.009Z",
+      "updatedAt": "2026-12-24T00:54:17.010Z"
+    },
+    {
+      "id": "col_e8c92c7ce29e385e",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "name": "All-Time Sci-Fi Classics",
+      "description": "Expansive world-building and contemplative science fiction.",
+      "items": [
+        {
+          "tmdbId": 693134,
+          "mediaType": "movie",
+          "title": "Dune: Part Two",
+          "year": 2024,
+          "posterUrl": "/src/assets/images/poster_echoes_of_saturn_1798073152526.jpg",
+          "posterPalette": {
+            "from": "#1A1624",
+            "via": "#2C2318",
+            "to": "#0B0A0F",
+            "accent": "#E5A93D",
+            "motif": "orbit"
+          },
+          "voteAverage": 8.2
+        },
+        {
+          "tmdbId": 157336,
+          "mediaType": "movie",
+          "title": "Interstellar",
+          "year": 2014,
+          "posterUrl": null,
+          "posterPalette": {
+            "from": "#0F172A",
+            "via": "#1E293B",
+            "to": "#07090F",
+            "accent": "#C4B5FD",
+            "motif": "orbit"
+          },
+          "voteAverage": 8.5
+        },
+        {
+          "tmdbId": 27205,
+          "mediaType": "movie",
+          "title": "Inception",
+          "year": 2010,
+          "posterUrl": "/src/assets/images/poster_midnight_signal_1798073151751.jpg",
+          "posterPalette": {
+            "from": "#101828",
+            "via": "#1B253A",
+            "to": "#0B0A0F",
+            "accent": "#8E73FF",
+            "motif": "noir"
+          },
+          "voteAverage": 8.4
+        }
+      ],
+      "createdAt": "2026-12-24T00:54:17.009Z",
+      "updatedAt": "2026-12-24T00:54:17.010Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_9ba0f7980edd701a",
+      "userId": "usr_e38fc7a70e3c1fd3",
+      "profileId": "prf_c55ac7d6634c374c",
+      "title": "Welcome to CineVault",
+      "message": "Your demo profile is ready with curated watchlists, progress trackers, and collections.",
+      "read": false,
+      "createdAt": "2026-12-24T00:54:17.011Z"
+    }
+  ],
+  "resetTokens": []
+}

@@ -1,0 +1,6 @@
+{
+  "name": "CineVault",
+  "description": "Discover movies and web series, check region-aware OTT streaming availability, track viewing progress, curate collections, and manage personal watchlists and statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
